@@ -1,0 +1,9 @@
+# Откуда реально скачаны фикстуры (curl, 2026-11-30). Формат: имя_файла URL
+# Нужно, потому что ссылку на карточку в HTML нет — берём из адреса.
+rostender-96751207.html https://rostender.info/region/kemerovskaya-oblast/kemerovo/96751207-tender-okazanie-uslug-po-tehnicheskomu-obslujivaniyu-oborudovaniya-sistemy-videonablyudeniya-i-sistemy-kontrolya-dostupa
+rostender-96953125.html https://rostender.info/region/kemerovskaya-oblast/kemerovo/96953125-tender-okazanie-uslug-po-tehnicheskomu-obslujivaniyu-sistem-kontrolya-i-upravleniya-dostupom-skud-i-sistem-videonablyudeniya-na
+rostender-96953130.html https://rostender.info/region/kemerovskaya-oblast/kemerovo/96953130-tender-okazanie-uslug-tehnicheskogo-obslujivaniya-sistemy-pojarnoj-signalizacii-sps-sistemy-opoveshcheniya-i-upravleniya-evakuacii
+rostender-96913675.html https://rostender.info/region/kemerovskaya-oblast/leninsk-kuzneckij/96913675-tender-okazanie-uslug-po-tehnicheskomu-obslujivaniyu-i-remontu-sistem-kontrolya-i-upravleniya-dostupom-tehnicheskomu
+rostender-96925305.html https://rostender.info/region/kemerovskaya-oblast/myski/96925305-tender-okazanie-uslug-po-tehnicheskomu-obslujivaniyu-to-sistem-ohranno-pojarnoj-signalizacii-ops-zdanij-territorialnyh-otdelov
+bt-345023572-kanck-sos.html https://goszakaz.bt.su/tender/345023572.html
+rutend-42094399.html https://rutend.ru/tenders/42094399

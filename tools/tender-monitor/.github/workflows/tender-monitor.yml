@@ -1,0 +1,40 @@
+name: Tender monitor
+on:
+  schedule:
+    - cron: "*/30 * * * *"      # каждые 30 минут; ЕИС/агрегаторы не любим дёргать чаще
+  workflow_dispatch: {}          # ручной запуск
+permissions:
+  contents: write
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore БД (дедуп между запусками)
+        uses: actions/cache@v4
+        with:
+          path: data/tenders.sqlite3
+          key: tender-db-${{ github.run_id }}
+          restore-keys: tender-db-
+
+      - name: Прогон монитора
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 monitor.py
+
+      - name: Сохранить артефакты (json + markdown-сводка)
+        uses: actions/upload-artifact@v4
+        with:
+          name: tender-digest
+          path: |
+            out/tenders.json
+            out/digest-*.md
+          retention-days: 30

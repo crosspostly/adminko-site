@@ -1,0 +1,8 @@
+.env
+*.env
+data/
+out/
+__pycache__/
+*.pyc
+.venv/
+DEMO_HISTORY.txt
